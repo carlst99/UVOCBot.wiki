@@ -1,0 +1,29 @@
+# Updating a Hosted Instance
+
+To update a hosted instance of UVOCBot, you will need to take the following steps:
+
+1. Obtain a SQL Migration Script
+2. Stop the process
+3. Copy the new binary in-place
+4. Apply the SQL migration
+5. Start the process
+
+### Get a SQL Migration Script
+
+When you download a release package, the relevant SQL migration script should be included. If you want to make your own, use the following commands:
+
+Command Line:
+
+`dotnet ef migrations script --idempotent`
+
+Visual Studio Package Manager
+
+`Script-Migration -Idempotent`
+
+Idempotent scripts are recommended, as you don't have to worry about versioning.
+
+### Applying the Migration Script
+
+Run the following command, replacing the relevant parameters:
+
+`mysql --user=user_name --password=your_password db_name < migrate.sql`
