@@ -26,4 +26,4 @@ Idempotent scripts are recommended, as you don't have to worry about versioning.
 
 Run the following command, replacing the relevant parameters:
 
-`mysql --user=user_name --password=your_password db_name < migrate.sql`
+`sudo mariadb --user=user_name --password=your_password db_name < migrate.sql`
