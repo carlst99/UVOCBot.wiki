@@ -3,10 +3,10 @@
 To update a hosted instance of UVOCBot, you will need to take the following steps:
 
 1. Obtain a SQL Migration Script
-2. Stop the process
+2. Stop the API process
 3. Copy the new binary in-place
 4. Apply the SQL migration
-5. Start the process
+5. Start the API process
 
 ### Get a SQL Migration Script
 
