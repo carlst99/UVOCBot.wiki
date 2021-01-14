@@ -5,15 +5,15 @@ We'll be installing some packages throughout this guide, so start by updating yo
 
 ### Installing dotnet-5
 
-- Head over to the [dotnet-5 download page](https://dotnet.microsoft.com/download/dotnet/5.0) and grab the direct link for the Linux ARM*32* SDK binary. Raspbian isn't yet 64-bit, so don't try with the 64-bit binary.
-- In your terminal, run the `wget <address>` command, substituting in the direct download link
-- Now, we'll extract the dotnet package to the `/opt` directory. Run `sudo mkdir -p /opt/dotnet-5 && tar zxf dotnet-sdk-<version>-linux-arm.tar.gz -C /opt/dotnet-5`. Make sure you substitute in your package version
-- Next, we'll install the required dependencies. Run `sudo apt-get -y install libunwind8 gettext`
-- Now, we'll setup our environment to run dotnet. Open your `.bashrc` file in your favourite editor. I like to use nano - `nano ~/.bashrc`. Add the following lines
-  - `export "DOTNET_ROOT=/opt/dotnet-5"`
-  - `export "PATH=$PATH:/opt/dotnet-5"`
-- Finally, run `source ~/.bashrc` to apply the changes.
-- Done! Check that it's working by running `dotnet --info`
+1. Head over to the [dotnet-5 download page](https://dotnet.microsoft.com/download/dotnet/5.0) and grab the direct link for the Linux ARM*32* SDK binary. Raspbian isn't yet 64-bit, so don't try with the 64-bit binary.
+2. In your terminal, run the `wget <address>` command, substituting in the direct download link
+3. Now, we'll extract the dotnet package to the `/opt` directory. Run `sudo mkdir -p /opt/dotnet-5 && tar zxf dotnet-sdk-<version>-linux-arm.tar.gz -C /opt/dotnet-5`. Make sure you substitute in your package version
+4. Next, we'll install the required dependencies. Run `sudo apt-get -y install libunwind8 gettext`
+5. Now, we'll setup our environment to run dotnet. Open your `.bashrc` file in your favourite editor. I like to use nano - `nano ~/.bashrc`. Add the following lines
+    1. `export "DOTNET_ROOT=/opt/dotnet-5"`
+    2. `export "PATH=$PATH:/opt/dotnet-5"`
+6. Finally, run `source ~/.bashrc` to apply the changes.
+7. Done! Check that it's working by running `dotnet --info`
 
 ### Installing mariadb
 
