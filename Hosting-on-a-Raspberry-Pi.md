@@ -1,4 +1,4 @@
-If you're planning on hosting UVOCBot on a Raspberry Pi, these instructions should help you get ready to go. One thing to note, is that **you will need a Raspberry Pi 2 or upwards**. Unfortunately, the dotnet SDK relies on the ARMv7 architecture, which rules out the first generation and pi Zeroes, which use the ARMv6 architecture. Furthermore, unless you'd like to build MySQL/mariadb yourself, you'll need to be running *Raspbian OS*.
+If you're planning on hosting UVOCBot on a Raspberry Pi, these instructions should help you get ready to go. One thing to note, is that **you will need a Raspberry Pi 2 or upwards**. Unfortunately, the dotnet SDK relies on the ARMv7 architecture, which rules out the first generation and pi Zeroes, which use the ARMv6 architecture. Furthermore, unless you'd like to build mariadb yourself, you'll need to be running *Raspbian OS*.
 
 We'll be installing some packages throughout this guide, so start by updating your system:
 `sudo apt update && sudo apt upgrade`
@@ -17,7 +17,7 @@ We'll be installing some packages throughout this guide, so start by updating yo
 
 ### Installing mariadb
 
-This is easy as long as you're running Raspbian. Simply install mariadb using `sudo apt install mariadb-server`. If you *aren't* running Raspbian, you'll probably have to compile mariadb yourself.
+This is easy as long as you're running Raspbian. Simply install mariadb using `sudo apt install mariadb-server`. If you *aren't* running Raspbian, you'll probably have to compile it yourself.
 
 ---
 
