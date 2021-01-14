@@ -1,5 +1,11 @@
 These generic instructions should help you get UVOCBot up and running on a Linux-based host.
 
+### Installing .NET 5
+
+If you're installing using a package manager, head over to the [Microsoft Docs](https://docs.microsoft.com/en-nz/dotnet/core/install/linux) for information on installing .NET on Linux.
+
+If you need to manually install .NET (for example, because it isn't available from your package manager), read the [Hosting on a Raspberry Pi](Hosting-on-a-Raspberry-Pi) page. The prerequisite packages are obviously distro-specific. Head to the [Microsoft Docs](https://docs.microsoft.com/en-nz/dotnet/core/install/linux) to check which prerequisites your distro will need installed.
+
 ### Setting up the Database
 
 1. UVOCBot utilises MySQL/MariaDB as a database provider. Kick things off by installing one of these using your package manager.\
