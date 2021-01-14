@@ -23,4 +23,4 @@ This is easy as long as you're running Raspbian. Simply install mariadb using `s
 
 ### Next Steps
 
-Now, head on over to the [Hosting on Linux](https://github.com/carlst99/UVOCBot/wiki/Hosting-on-Linux) page and kick things off by setting up mariadb.
+Now, head on over to the [Hosting on Linux](Hosting-on-Linux) page and kick things off by setting up mariadb.
