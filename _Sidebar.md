@@ -1,5 +1,6 @@
-[Home](https://github.com/carlst99/UVOCBot/wiki)\
-Hosting
-- [Hosting on Linux](https://github.com/carlst99/UVOCBot/wiki/Hosting-on-Linux)
-- [Hosting on a Raspberry Pi](https://github.com/carlst99/UVOCBot/wiki/Hosting-on-a-Raspberry-Pi)
-- [Updating a Hosted Instance](https://github.com/carlst99/UVOCBot/wiki/Updating-a-Hosted-Instance)
+[Home](Home)
+
+Hosting\
+&nbsp;&nbsp;&nbsp;&nbsp;[Hosting on Linux](Hosting-on-Linux)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Hosting on a Raspberry Pi](Hosting-on-a-Raspberry-Pi)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Updating a Hosted Instance](Updating-a-Hosted-Instance)
