@@ -25,3 +25,13 @@ For example, to install MariaDB using *apt*:
 8. `exit` the mysql shell and check that everything works, by entering the shell with the new user you created and ensuring it can see the database
     1. `sudo mysql -u <username> -p`
     2. `SHOW DATABASES;`
+
+### Installing UVOCBot
+
+1. Create a directory to store the binaries. It's recommended, but not required to use the `/opt` pattern: `sudo mkdir /opt/uvocbot`
+2. Download and extract a full installation package from the [latest release](https://github.com/carlst99/UVOCBot/releases/latest) into the installation directory
+3. Make all of the binaries you just downloaded executable: `chmod 744 <file>`
+
+*TODO:*
+Run migration script\
+Setup environment variables
