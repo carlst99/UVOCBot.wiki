@@ -18,3 +18,9 @@ We'll be installing some packages throughout this guide, so start by updating yo
 ### Installing mariadb
 
 This is easy as long as you're running Raspbian. Simply install mariadb using `sudo apt install mariadb-server`. If you *aren't* running Raspbian, you'll probably have to compile mariadb yourself.
+
+---
+
+### Next Steps
+
+Now, head on over to the [Hosting on Linux](https://github.com/carlst99/UVOCBot/wiki/Hosting-on-Linux) page and kick things off by setting up mariadb.
