@@ -6,7 +6,7 @@ At a minimum, you need the **.NET 5 Runtime** and **ASP.NET Core 5 Runtime** pac
 
 If you're installing using a package manager, head over to the [Microsoft Docs](https://docs.microsoft.com/en-nz/dotnet/core/install/linux) for information on installing .NET on Linux.
 
-If you need to manually install .NET (for example, because it isn't available from your package manager), read the [Hosting on a Raspberry Pi](Hosting-on-a-Raspberry-Pi) page. The prerequisite packages are obviously distro-specific. Head to the [Microsoft Docs](https://docs.microsoft.com/en-nz/dotnet/core/install/linux) to check which prerequisites your distro will need installed.
+If you need to manually install .NET (for example, because it isn't available from your package manager), read the [Hosting on a Raspberry Pi](Hosting-on-a-Raspberry-Pi) page for a quick guide. The prerequisite packages are obviously distro-specific. Head to the [Microsoft Docs](https://docs.microsoft.com/en-nz/dotnet/core/install/linux) to check which prerequisites your distro will need installed.
 
 ### Setting up the Database
 
