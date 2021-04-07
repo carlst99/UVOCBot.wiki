@@ -1,4 +1,6 @@
-If you're planning on hosting UVOCBot on a Raspberry Pi, these instructions should help you get ready to go. One thing to note, is that **you will need a Raspberry Pi 2 or upwards**. Unfortunately, the dotnet SDK relies on the ARMv7 architecture, which rules out the first generation and Pi Zeroes, which use the ARMv6 architecture. Furthermore, unless you'd like to build mariadb yourself, you'll need to be running *Raspbian OS*.
+If you're planning on hosting UVOCBot on a Raspberry Pi, these instructions should help you get ready to go. Please note:
+- **You will need a Raspberry Pi 2 or upwards**. Unfortunately, the dotnet SDK relies on the ARMv7 architecture, which rules out the first generation and Pi Zeroes, which use the ARMv6 architecture. 
+- Unless you'd like to build mariadb yourself, you'll need to be running **Raspbian OS**.
 
 We'll be installing some packages throughout this guide, so start by updating your system:
 ```
