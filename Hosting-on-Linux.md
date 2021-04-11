@@ -30,7 +30,7 @@ If you need to manually install .NET (for example, because it isn't available fr
 
 4. Create a new database for UVOCBot. You can use any name you like.
     ```
-    CREATE DATABSE <dbname>;`
+    CREATE DATABASE <dbname>;
     ```
 
 5. Optionally (but ***highly*** recommended), create a new user to interact with the database:
