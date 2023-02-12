@@ -2,7 +2,7 @@ These generic instructions should help you get UVOCBot up and running on a Linux
 
 ### Installing .NET 6
 
-At a minimum, you need the **.NET 6 Runtime**. However, I'd recommend installing the SDK.
+At a minimum, you need the **.NET 7 Runtime**. However, I'd recommend installing the SDK.
 
 If you're installing using a package manager, head over to the [Microsoft Docs](https://docs.microsoft.com/dotnet/core/install/linux) for information about installing .NET on Linux.
 
@@ -10,7 +10,7 @@ If you need to manually install .NET (for example, because it isn't available fr
 
 ### Setting up the Database
 
-1. UVOCBot utilises **MariaDB** as a database provider, so grab it from your favourite package manager. Using `apt` as an example:
+1. UVOCBot uses **MariaDB** as a database provider, so grab it from your favourite package manager. Using `apt` as an example:
     ```
     sudo apt install mariadb-server
     ````
