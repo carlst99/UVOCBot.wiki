@@ -1,6 +1,6 @@
 These generic instructions should help you get UVOCBot up and running on a Linux-based host.
 
-### Installing .NET 6
+### Installing .NET 7
 
 At a minimum, you need the **.NET 7 Runtime**. However, I'd recommend installing the SDK.
 
